@@ -1,0 +1,14 @@
+{
+  "kdeconnectCli": "%ProgramFiles%\\KDE Connect\\bin\\kdeconnect-cli.exe",
+  "screenshotDir": "%USERPROFILE%\\Pictures\\Screenshots",
+  "deviceIds": [],
+  "allowAllDevices": false,
+  "extensions": [".png", ".jpg", ".jpeg"],
+  "pollMilliseconds": 200,
+  "fileReadyTimeoutSeconds": 20,
+  "stableChecks": 2,
+  "checkIntervalMs": 100,
+  "retryCount": 2,
+  "retryDelaySeconds": 3,
+  "logMaxBytes": 2097152
+}

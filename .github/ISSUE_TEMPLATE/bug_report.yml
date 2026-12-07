@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a problem with KDE Connect Screenshot Sync
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Remove personal device IDs, names, paths, and screenshots from logs before posting.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: kdeconnect
+    attributes:
+      label: KDE Connect version
+      placeholder: 26.08.1
+    validations:
+      required: true
+  - type: dropdown
+    id: device-status
+    attributes:
+      label: Device status in KDE Connect
+      options:
+        - Paired and reachable
+        - Paired but offline
+        - Not paired
+        - Not listed
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the behavior and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant sync.log lines
+      description: Remove personal data first.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Screenshot Sync version
+      placeholder: 0.1.0
+    validations:
+      required: true
