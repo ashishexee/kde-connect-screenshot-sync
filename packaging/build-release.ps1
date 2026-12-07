@@ -27,7 +27,7 @@ New-Item -ItemType Directory -Path (Join-Path $portableDir 'assets') -Force | Ou
 New-Item -ItemType Directory -Path (Join-Path $portableDir 'docs') -Force | Out-Null
 
 Copy-Item -Path (Join-Path $srcDir '*') -Destination $portableDir -Recurse -Force
-Copy-Item -LiteralPath (Join-Path $assetsDir 'icon.ico') -Destination (Join-Path $portableDir 'assets\icon.ico') -Force
+Copy-Item -Path (Join-Path $assetsDir '*') -Destination (Join-Path $portableDir 'assets') -Recurse -Force
 Copy-Item -LiteralPath (Join-Path $repoRoot 'README.md') -Destination $portableDir -Force
 Copy-Item -LiteralPath (Join-Path $repoRoot 'LICENSE') -Destination $portableDir -Force
 Copy-Item -LiteralPath (Join-Path $repoRoot 'CHANGELOG.md') -Destination $portableDir -Force
