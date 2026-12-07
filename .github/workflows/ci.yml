@@ -1,4 +1,4 @@
-name: CI
+﻿name: CI
 
 on:
   push:
@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install Pester 3.4.0
         shell: powershell
@@ -37,3 +37,4 @@ jobs:
         run: |
           Install-Module PSScriptAnalyzer -Scope CurrentUser -Force -SkipPublisherCheck
           Invoke-ScriptAnalyzer -Path .\src -Recurse -Severity Error
+
