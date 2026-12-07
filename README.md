@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" width="140" alt="KDE Connect Screenshot Sync logo">
+  <img src="assets/icon.png" width="140" alt="KDE Connect Screenshot Sync icon">
 </p>
 
 # KDE Connect Screenshot Sync
