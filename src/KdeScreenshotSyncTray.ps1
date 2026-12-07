@@ -607,6 +607,8 @@ try {
     Write-TrayLog 'Tray supervisor started.'
 
     $iconCandidates = @(
+        (Join-Path $PSScriptRoot 'assets\tray.ico'),
+        (Join-Path (Split-Path -Parent $PSScriptRoot) 'assets\tray.ico'),
         (Join-Path $PSScriptRoot 'assets\icon.ico'),
         (Join-Path (Split-Path -Parent $PSScriptRoot) 'assets\icon.ico'),
         (Join-Path $PSScriptRoot 'icon.ico'),

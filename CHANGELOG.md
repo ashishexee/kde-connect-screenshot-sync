@@ -5,6 +5,13 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.3] - 2026-12-07
+
+### Changed
+
+- Added a dedicated multi-size tray icon with a simplified blue sync mark so the notification-area icon stays legible at 16/20/24/32 px.
+- Kept the phone + sync brand icon for the README, installer, and Start Menu.
+
 ## [0.1.2] - 2026-12-07
 
 ### Fixed
